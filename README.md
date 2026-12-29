@@ -29,7 +29,9 @@ those addresses keep only what jsDelivr already cached. Rebuild such a page to m
 | Arcadia Pets | `mods/arcadia_pets/curseforge/` |
 | Arcadia Prestige | `mods/arcadia_prestige/curseforge/` |
 | Arcadia SkyBlock | `mods/arcadia_skyblock/curseforge/` |
+| Arcadia Skyblock (modpack) | `mods/arcadia-skyblock-pack/curseforge/` |
 | Arcadia Spawn | `mods/arcadia_spawn/curseforge/` |
+| Arcadia V2: Echoes of Power (modpack) | `mods/arcadia-v2/curseforge/` |
 | My Girlfriend Laura | `mods/lauramod/curseforge/` |
 | Just Replay | `mods/justreplay/curseforge/` |
 | RS Polymorph | `mods/rspolymorph/curseforge/` |
@@ -76,7 +78,9 @@ ces adresses ne servent plus que ce que jsDelivr a déjà en cache. Reconstruire
 | Arcadia Pets | `mods/arcadia_pets/curseforge/` |
 | Arcadia Prestige | `mods/arcadia_prestige/curseforge/` |
 | Arcadia SkyBlock | `mods/arcadia_skyblock/curseforge/` |
+| Arcadia Skyblock (modpack) | `mods/arcadia-skyblock-pack/curseforge/` |
 | Arcadia Spawn | `mods/arcadia_spawn/curseforge/` |
+| Arcadia V2: Echoes of Power (modpack) | `mods/arcadia-v2/curseforge/` |
 | My Girlfriend Laura | `mods/lauramod/curseforge/` |
 | Just Replay | `mods/justreplay/curseforge/` |
 | RS Polymorph | `mods/rspolymorph/curseforge/` |
